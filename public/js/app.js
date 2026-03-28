@@ -305,7 +305,10 @@ function openBenefitModal(catalog, b) {
 }
 
 function closeModal() {
-  document.getElementById("detail-modal").hidden = true;
+  const modal = document.getElementById("detail-modal");
+  modal.hidden = true;
+  const title = document.getElementById("detail-title");
+  if (title) title.textContent = "요금제·혜택 상세";
 }
 
 function renderSegments(catalog) {

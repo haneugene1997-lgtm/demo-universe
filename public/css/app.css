@@ -74,18 +74,20 @@ body.home {
   vertical-align: top;
 }
 
-/* 세로형 캡처: 하단 네 번째 탭(나의 구독) 아이콘 정중앙 위 — 캡처 여백 때문에 87.5%보다 약간 왼쪽 */
+/* 세로형 캡처: 나의 구독 탭 위 — 터치 영역 넓게(최소 56px 권장 이상) */
 .helper-fab {
   position: absolute;
-  left: 82%;
+  left: 76%;
   bottom: 17.2%;
   transform: translateX(-50%);
   z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 46px;
-  height: 46px;
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  min-height: 58px;
   border-radius: 50%;
   /* T 우주 / 도우미 톤: 딥 블루 → 라벤더 (앱 카드·헬퍼 UI와 유사) */
   background: linear-gradient(145deg, #3d2fa8 0%, #6b4fd8 38%, #a380f9 72%, #7eb8ff 100%);
@@ -95,7 +97,7 @@ body.home {
     inset 0 1px 0 rgba(255, 255, 255, 0.22);
   border: 1px solid rgba(255, 255, 255, 0.28);
   text-decoration: none;
-  font-size: 22px;
+  font-size: 28px;
   line-height: 1;
   filter: none;
   transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
@@ -326,14 +328,17 @@ article.info-card {
 }
 
 .quick-tab-btn {
-  padding: 10px 14px;
+  min-height: 44px;
+  padding: 10px 16px;
   border-radius: 999px;
   border: 1px solid #3a3a3c;
   background: #121212;
   color: #c4b5fd;
-  font-size: 12px;
+  font-size: 13px;
   cursor: pointer;
   font-family: inherit;
+  line-height: 1.35;
+  text-align: left;
 }
 
 .quick-tab-btn:hover {
