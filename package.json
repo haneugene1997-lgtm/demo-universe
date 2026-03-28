@@ -1,0 +1,7 @@
+{
+  "name": "t-universe-demo",
+  "private": true,
+  "scripts": {
+    "start": "cd public && python3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>T 우주 — 홈</title>
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body class="home">
+    <div id="view-home" class="view view-home">
+      <div class="entry-root">
+        <div class="entry-frame">
+          <img
+            src="assets/t-universe-main.png"
+            width="801"
+            height="1024"
+            alt="T 우주 메인 화면"
+            decoding="async"
+          />
+          <a class="helper-fab" href="#helper" title="T 우주 도우미 열기">
+            <span class="sr-only">T 우주 도우미</span>
+            💬
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="view-helper" class="view view-helper">
+      <header class="helper-header">
+        <a href="#" id="helper-back">← 홈</a>
+        <div class="helper-title-row">
+          <span class="gradient-dot" aria-hidden="true"></span>
+          <span class="helper-brand">T 우주 도우미</span>
+        </div>
+        <button type="button" class="btn-reset" id="reset-chat">초기화</button>
+      </header>
+
+      <div id="helper-scroll" class="helper-scroll">
+        <section class="helper-hero">
+          <div class="helper-hero-icon" aria-hidden="true"></div>
+          <h1>무엇을 도와드릴까요?</h1>
+          <p>아래에서 추천·빠른 질문을 고르고, 같은 화면 아래 대화를 이어가세요.</p>
+        </section>
+
+        <section class="helper-section">
+          <div class="section-intro">
+            <h2>요금제 고객별 추천</h2>
+            <p>카드를 누르면 요금제 상세를 볼 수 있어요.</p>
+          </div>
+          <div id="segment-list" class="segment-list"></div>
+        </section>
+
+        <section class="helper-section">
+          <div class="section-intro">
+            <h2>추천 혜택</h2>
+            <p>우주패스·제휴 혜택을 요약했습니다.</p>
+          </div>
+          <div id="benefit-list" class="benefit-list"></div>
+        </section>
+
+        <section class="helper-section quick-section">
+          <h2 class="quick-heading">빠른 질문</h2>
+          <div id="quick-list" class="quick-list"></div>
+        </section>
+
+        <section class="chat-section" aria-label="대화">
+          <div id="chat-log" class="chat-log"></div>
+        </section>
+      </div>
+
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <label class="sr-only" for="chat-input">T 우주 도우미에게 질문</label>
+        <input id="chat-input" name="q" type="text" placeholder="T 우주 도우미에게 물어보기" />
+        <button type="submit" class="chat-send" aria-label="보내기">↑</button>
+      </form>
+    </div>
+
+    <div id="detail-modal" class="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="detail-modal__backdrop" data-close-modal></div>
+      <div class="detail-modal__panel">
+        <div class="detail-modal__head">
+          <h2 id="detail-title"></h2>
+          <button type="button" class="detail-modal__close" data-close-modal aria-label="닫기">×</button>
+        </div>
+        <div id="detail-body" class="detail-modal__body"></div>
+        <a
+          id="detail-official"
+          class="detail-modal__cta"
+          href="https://www.sktuniverse.co.kr/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >공식 페이지에서 보기</a
+        >
+      </div>
+    </div>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
